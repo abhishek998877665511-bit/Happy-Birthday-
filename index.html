@@ -2,898 +2,958 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy 16th Birthday Kanha Diwedi | Playboy Edition</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday Shreya Bahan 🎂✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --gold: #ffd700;
-      --gold-2: #ff9e00;
-      --pink: #ff1e8e;
-      --cyan: #00f0ff;
-      --glass: rgba(28, 12, 42, 0.72);
-      --text: #fff9ff;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    :root {
+      --cream: #fdf6f0;
+      --blush: #f9e4e4;
+      --rose: #d94f6a;
+      --deep-rose: #9e2a47;
+      --maroon: #260812;
+      --gold: #e7c27d;
+      --ink: #3a2328;
+    }
 
     body {
-      background: linear-gradient(160deg, #1a0629 0%, #2d0836 35%, #120826 70%, #090414 100%);
-      background-attachment: fixed;
-      color: var(--text);
       font-family: 'Poppins', sans-serif;
-      overflow-x: hidden;
+      background: var(--cream);
+      color: var(--ink);
       min-height: 100vh;
-    }
-
-    /* ANIMATED AMBIENT BACKGROUND LAYER */
-    .bg-glow {
-      position: fixed;
-      inset: 0;
-      z-index: -3;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(255, 30, 142, 0.22), transparent 45%),
-        radial-gradient(circle at 80% 35%, rgba(255, 215, 0, 0.16), transparent 45%),
-        radial-gradient(circle at 50% 85%, rgba(0, 240, 255, 0.15), transparent 50%);
-    }
-
-    /* FALLING SPARKLES & FLOATING BALLOONS CONTAINER */
-    #ambient-layer {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
       overflow: hidden;
-      z-index: -1;
+      position: relative;
     }
 
-    .fall-item {
+    .scene {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.8s ease, transform 0.8s ease;
+      overflow-y: auto;
+    }
+
+    .scene.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* ================= SCENE 1: INTRO GIFT ================= */
+    #scene-intro {
+      background: radial-gradient(circle at center, #fffaf7 0%, #fae5e5 100%);
+      text-align: center;
+    }
+
+    .sub-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a86b77;
+      margin-bottom: 18px;
+    }
+
+    .gift-wrap {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s ease;
+    }
+
+    .gift-wrap:active { transform: scale(0.94); }
+
+    .gift-emoji {
+      font-size: 5.5rem;
+      animation: floatGift 2.4s ease-in-out infinite;
+      filter: drop-shadow(0 14px 20px rgba(217, 79, 106, 0.25));
+    }
+
+    @keyframes floatGift {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-12px) rotate(2deg); }
+    }
+
+    .script-title {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.6rem;
+      color: var(--rose);
+      margin-top: 16px;
+    }
+
+    .tap-hint {
+      font-size: 0.82rem;
+      color: #8c5a64;
+      margin-top: 8px;
+      animation: pulseText 1.8s infinite;
+    }
+
+    @keyframes pulseText {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    /* ================= SCENE 2: BLOSSOM TREE ================= */
+    #scene-tree {
+      background: linear-gradient(180deg, #fff9f5 0%, #fce8e8 100%);
+      justify-content: space-between;
+      padding: 36px 20px 32px;
+    }
+
+    .tree-header {
+      text-align: center;
+      max-width: 420px;
+      z-index: 2;
+    }
+
+    .tree-header small {
+      font-size: 0.76rem;
+      letter-spacing: 1.5px;
+      color: #a66a75;
+      text-transform: uppercase;
+    }
+
+    .tree-header h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.5rem;
+      color: var(--rose);
+      margin: 6px 0;
+    }
+
+    .tree-header p {
+      font-size: 0.9rem;
+      color: #5c3a42;
+      line-height: 1.5;
+    }
+
+    #tree-canvas {
+      width: 100%;
+      max-width: 380px;
+      height: 320px;
+      display: block;
+    }
+
+    .primary-btn {
+      background: linear-gradient(135deg, var(--rose), var(--deep-rose));
+      color: #fff;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 50px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(217, 79, 106, 0.35);
+      transition: transform 0.2s ease, opacity 0.4s ease;
+    }
+
+    .primary-btn:active { transform: scale(0.96); }
+
+    /* ================= SCENE 3: MUSEUM DOOR ================= */
+    #scene-door {
+      background: radial-gradient(circle at top, #421020 0%, var(--maroon) 75%);
+      color: #fbeee6;
+      text-align: center;
+    }
+
+    .museum-kicker {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .museum-sub {
+      font-size: 0.8rem;
+      color: #cfa9b2;
+      margin-bottom: 24px;
+    }
+
+    .door-frame {
+      width: 210px;
+      height: 310px;
+      border-radius: 110px 110px 8px 8px;
+      border: 2px solid var(--gold);
+      padding: 8px;
+      perspective: 900px;
+      position: relative;
+      background: radial-gradient(circle at center, #ffe8b8 0%, #d99b52 55%, #3d111e 100%);
+      box-shadow: 0 0 40px rgba(231, 194, 125, 0.25);
+      cursor: pointer;
+    }
+
+    .door-leaf {
+      width: 100%;
+      height: 100%;
+      border-radius: 102px 102px 4px 4px;
+      background: linear-gradient(160deg, #5e172c, #330a16);
+      border: 1px solid rgba(231, 194, 125, 0.6);
+      transform-origin: left center;
+      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .door-frame.open .door-leaf {
+      transform: rotateY(-112deg);
+    }
+
+    .door-plaque {
+      border: 1px solid rgba(231, 194, 125, 0.55);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin-bottom: 24px;
+    }
+
+    .door-knob {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px var(--gold);
       position: absolute;
-      top: -30px;
-      opacity: 0.8;
-      animation: fallDown linear infinite;
+      right: 18px;
+      top: 55%;
     }
 
-    @keyframes fallDown {
-      0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
-      10% { opacity: 0.9; }
-      90% { opacity: 0.8; }
-      100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
-    }
-
-    .balloon {
+    .door-inside-text {
       position: absolute;
-      bottom: -80px;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #421020;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.7rem;
+      pointer-events: none;
+    }
+
+    /* ================= SCENE 4: ROOMS CONTAINER ================= */
+    #scene-rooms {
+      background: linear-gradient(180deg, #fff8f3 0%, #fae8e8 100%);
+      justify-content: flex-start;
+      padding-top: 28px;
+    }
+
+    .room-wrapper {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .room {
+      display: none;
+      width: 100%;
+      animation: fadeUp 0.55s ease;
+    }
+
+    .room.active { display: flex; flex-direction: column; align-items: center; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .room-tag {
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a66a75;
+      margin-bottom: 6px;
+    }
+
+    .room h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .room h2 span {
+      font-family: 'Dancing Script', cursive;
+      color: var(--rose);
+      font-size: 2.1rem;
+    }
+
+    .room-desc {
+      font-size: 0.82rem;
+      color: #7c545d;
+      margin-bottom: 18px;
+    }
+
+    /* ROOM 1: SCRATCH CARD */
+    .scratch-box {
+      position: relative;
+      width: 260px;
+      height: 280px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #fff;
+      border: 6px solid #fff;
+      box-shadow: 0 14px 32px rgba(90, 30, 45, 0.14);
+      margin-bottom: 16px;
+      touch-action: none;
+    }
+
+    .scratch-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #scratch-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    /* ROOM 2: TILE PUZZLE */
+    .puzzle-grid {
+      width: 270px;
+      height: 270px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      background: #fff;
+      padding: 6px;
+      border-radius: 16px;
+      box-shadow: 0 14px 32px rgba(90, 30, 45, 0.14);
+      margin-bottom: 14px;
+    }
+
+    .p-tile {
+      border-radius: 8px;
+      background-size: 258px 258px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .p-tile.selected {
+      transform: scale(0.92);
+      box-shadow: 0 0 0 3px var(--rose);
+    }
+
+    .puzzle-status {
+      font-size: 0.84rem;
+      color: var(--rose);
+      font-weight: 500;
+      min-height: 22px;
+      margin-bottom: 10px;
+    }
+
+    /* ROOM 3: SEALED ENVELOPE + VOICE NOTE */
+    .envelope-box {
+      width: 280px;
+      height: 180px;
+      background: #d9a773;
+      border-radius: 10px;
+      position: relative;
+      margin: 12px 0 18px;
+      cursor: pointer;
+      box-shadow: 0 12px 26px rgba(90, 40, 20, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .envelope-box:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-left: 140px solid transparent;
+      border-right: 140px solid transparent;
+      border-top: 96px solid #c9925c;
+      transform-origin: top;
+      transition: transform 0.6s ease;
+    }
+
+    .wax-seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #e63956, #8f162c);
+      color: #ffd9e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.28);
+    }
+
+    .letter-paper {
+      display: none;
+      width: 100%;
+      background: #fffdf9;
+      border: 1px solid #f0d7d7;
+      border-radius: 16px;
+      padding: 20px 18px;
+      text-align: left;
+      box-shadow: 0 12px 28px rgba(90, 30, 45, 0.1);
+      margin-bottom: 16px;
+      animation: fadeUp 0.55s ease;
+    }
+
+    .letter-paper.open { display: block; }
+
+    .letter-paper p {
+      font-size: 0.87rem;
+      line-height: 1.75;
+      color: #4a2e34;
+      margin-bottom: 10px;
+    }
+
+    .letter-sign {
+      text-align: right;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.5rem;
+      color: var(--rose);
+    }
+
+    .voice-player {
+      width: 100%;
+      background: #fff;
+      border: 1px solid #f2cfd6;
+      border-radius: 50px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+      box-shadow: 0 6px 16px rgba(217, 79, 106, 0.1);
+    }
+
+    .play-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: none;
+      background: var(--rose);
+      color: #fff;
+      font-size: 0.95rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .voice-meta { text-align: left; flex: 1; }
+    .voice-meta strong { display: block; font-size: 0.8rem; color: var(--ink); }
+    .voice-meta span { font-size: 0.72rem; color: #8c5a64; }
+
+    /* ROOM 4: PROMISES CHECKLIST */
+    .promise-card {
+      width: 100%;
+      background: #fff;
+      border: 1px solid #f1d4da;
+      border-radius: 18px;
+      padding: 16px;
+      text-align: left;
+      box-shadow: 0 12px 26px rgba(90, 30, 45, 0.08);
+      margin-bottom: 16px;
+    }
+
+    .promise-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 8px;
+      border-bottom: 1px dashed #f3dce0;
+      cursor: pointer;
+      font-size: 0.85rem;
+      color: #4a2e34;
+    }
+
+    .promise-row:last-child { border-bottom: none; }
+
+    .promise-row input {
+      accent-color: var(--rose);
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    #final-wish {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      background: #fff0f3;
+      border: 1px solid #f5b8c6;
+      border-radius: 14px;
+      animation: fadeUp 0.5s ease;
+    }
+
+    #final-wish h3 {
+      font-family: 'Dancing Script', cursive;
       font-size: 2rem;
-      opacity: 0.75;
-      filter: drop-shadow(0 0 10px rgba(255, 30, 142, 0.45));
-      animation: floatUp linear infinite;
+      color: var(--rose);
     }
 
-    @keyframes floatUp {
-      0% { transform: translateY(0) translateX(0) rotate(-6deg); opacity: 0; }
-      15% { opacity: 0.85; }
-      50% { transform: translateY(-55vh) translateX(18px) rotate(6deg); }
-      100% { transform: translateY(-115vh) translateX(-18px) rotate(-6deg); opacity: 0; }
+    /* PAGINATION DOTS */
+    .dots {
+      display: flex;
+      gap: 8px;
+      margin: 18px 0 24px;
     }
 
-    canvas#fx-canvas {
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #e5c3cb;
+      transition: all 0.3s ease;
+    }
+
+    .dot.active {
+      width: 24px;
+      border-radius: 10px;
+      background: var(--rose);
+    }
+
+    .ghost-btn {
+      background: transparent;
+      border: 1px solid #d9a0ac;
+      color: #8c4a58;
+      padding: 7px 16px;
+      border-radius: 30px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    #confetti-canvas {
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: 999;
     }
-
-    /* INTRO SCREEN: 15 TO 16 CAKE CUTTING */
-    #intro-screen {
-      position: fixed;
-      inset: 0;
-      background: radial-gradient(circle at center, #2d0b42 0%, #0c0314 78%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      z-index: 1000;
-      padding: 20px;
-      text-align: center;
-      transition: opacity 0.9s ease, visibility 0.9s ease, transform 0.9s ease;
-    }
-
-    #intro-screen.hidden {
-      opacity: 0;
-      visibility: hidden;
-      transform: scale(1.08);
-      pointer-events: none;
-    }
-
-    .intro-badge {
-      padding: 7px 18px;
-      border: 1px solid var(--gold);
-      border-radius: 50px;
-      color: var(--gold);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-      background: rgba(255, 215, 0, 0.1);
-      box-shadow: 0 0 22px rgba(255, 215, 0, 0.3);
-    }
-
-    .intro-title {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.5rem, 5vw, 2.5rem);
-      color: #fff;
-      margin-bottom: 20px;
-      text-shadow: 0 0 22px rgba(255, 30, 142, 0.75);
-    }
-
-    .cake-stage {
-      position: relative;
-      width: 280px;
-      height: 250px;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      margin: 8px 0 28px;
-    }
-
-    .age-number {
-      position: absolute;
-      top: 5px;
-      left: 50%;
-      transform: translateX(-50%);
-      font-family: 'Cinzel', serif;
-      font-size: 5rem;
-      font-weight: 900;
-      line-height: 1;
-      z-index: 6;
-      transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    #num-15 {
-      color: var(--gold);
-      text-shadow: 0 0 20px rgba(255, 215, 0, 0.9), 0 0 40px rgba(255, 30, 142, 0.6);
-    }
-
-    #num-15.sliced {
-      opacity: 0;
-      transform: translateX(-50%) scale(0.3) translateY(-40px) rotate(-15deg);
-    }
-
-    #num-16 {
-      opacity: 0;
-      transform: translateX(-50%) scale(0.2) translateY(40px);
-      background: linear-gradient(45deg, var(--gold), var(--pink), var(--cyan));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 28px rgba(255, 215, 0, 0.95));
-    }
-
-    #num-16.revealed {
-      opacity: 1;
-      transform: translateX(-50%) scale(1.3) translateY(-8px);
-    }
-
-    .cake-body {
-      position: relative;
-      width: 220px;
-      height: 125px;
-      display: flex;
-      justify-content: center;
-    }
-
-    .cake-half {
-      width: 110px;
-      height: 125px;
-      background: linear-gradient(180deg, #ff3e9d 0%, #ff3e9d 22%, #fff3d6 22%, #fff3d6 27%, #4a2015 27%, #2a100a 100%);
-      border-top: 5px solid var(--gold);
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8), inset 0 0 15px rgba(255, 215, 0, 0.25);
-      position: relative;
-      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .cake-left { border-radius: 18px 0 0 12px; border-right: 1px dashed rgba(255, 215, 0, 0.5); }
-    .cake-right { border-radius: 0 18px 12px 0; border-left: 1px dashed rgba(255, 215, 0, 0.5); }
-    .cake-body.cut .cake-left { transform: translateX(-34px) rotate(-9deg); }
-    .cake-body.cut .cake-right { transform: translateX(34px) rotate(9deg); }
-
-    .cake-plate {
-      position: absolute;
-      bottom: -12px;
-      width: 265px;
-      height: 16px;
-      background: linear-gradient(90deg, #7a5c12, var(--gold), #fff3a1, var(--gold), #7a5c12);
-      border-radius: 50%;
-      box-shadow: 0 5px 25px rgba(255, 215, 0, 0.5);
-    }
-
-    .knife {
-      position: absolute;
-      top: 35px;
-      right: -70px;
-      font-size: 3.3rem;
-      opacity: 0;
-      transform: rotate(-40deg);
-      z-index: 12;
-      transition: all 0.55s ease-in-out;
-    }
-
-    .knife.slash {
-      opacity: 1;
-      right: 112px;
-      top: 128px;
-      transform: rotate(-115deg);
-    }
-
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold), var(--gold-2), var(--pink));
-      background-size: 200% auto;
-      color: #08080c;
-      border: none;
-      padding: 15px 34px;
-      border-radius: 50px;
-      font-weight: 800;
-      font-size: 1rem;
-      letter-spacing: 1px;
-      cursor: pointer;
-      box-shadow: 0 0 28px rgba(255, 215, 0, 0.6);
-      transition: 0.3s;
-    }
-
-    .btn-gold:hover {
-      background-position: right center;
-      transform: scale(1.06);
-      box-shadow: 0 0 42px rgba(255, 30, 142, 0.85);
-    }
-
-    /* MAIN CONTAINER */
-    .container {
-      max-width: 1050px;
-      margin: 0 auto;
-      padding: 36px 18px 90px;
-      position: relative;
-      z-index: 2;
-    }
-
-    /* HERO */
-    .hero {
-      text-align: center;
-      padding: 35px 10px 42px;
-    }
-
-    .vip-pill {
-      display: inline-block;
-      padding: 8px 22px;
-      border-radius: 50px;
-      border: 1px solid var(--gold);
-      background: linear-gradient(90deg, rgba(255, 30, 142, 0.25), rgba(255, 215, 0, 0.18));
-      color: #ffe885;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      margin-bottom: 18px;
-      box-shadow: 0 0 24px rgba(255, 30, 142, 0.4);
-    }
-
-    .hero h1 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(2.3rem, 7.5vw, 4.2rem);
-      line-height: 1.15;
-      background: linear-gradient(90deg, var(--gold), #fff, var(--pink), var(--cyan), var(--gold));
-      background-size: 220% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: shine 4s linear infinite;
-      margin-bottom: 14px;
-      filter: drop-shadow(0 0 18px rgba(255, 30, 142, 0.35));
-    }
-
-    @keyframes shine {
-      to { background-position: 220% center; }
-    }
-
-    .hero p {
-      color: #f0e6ff;
-      max-width: 640px;
-      margin: 0 auto;
-      font-size: 1.03rem;
-      line-height: 1.75;
-    }
-
-    /* 3D TILT CARD (UPGRADED GLOW) */
-    .tilt-card {
-      position: relative;
-      background: linear-gradient(145deg, rgba(58, 16, 78, 0.82), rgba(18, 8, 34, 0.92));
-      border: 1.5px solid rgba(255, 215, 0, 0.55);
-      border-radius: 26px;
-      padding: 36px 26px;
-      margin: 28px auto;
-      max-width: 760px;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65), 0 0 38px rgba(255, 30, 142, 0.28);
-      transition: transform 0.15s ease;
-      text-align: center;
-      backdrop-filter: blur(12px);
-    }
-
-    .tilt-card h2 {
-      color: var(--gold);
-      font-family: 'Cinzel', serif;
-      margin-bottom: 14px;
-      font-size: 1.75rem;
-      text-shadow: 0 0 16px rgba(255, 215, 0, 0.5);
-    }
-
-    .tilt-card p {
-      color: #f6f0ff;
-      line-height: 1.85;
-      font-size: 1rem;
-    }
-
-    .section-title {
-      text-align: center;
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.55rem, 4.5vw, 2.1rem);
-      color: var(--gold);
-      margin: 60px 0 26px;
-      letter-spacing: 1.5px;
-      text-shadow: 0 0 20px rgba(255, 215, 0, 0.45);
-    }
-
-    /* FLIPPABLE PLAYBOY LETTERS */
-    .letters-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 22px;
-    }
-
-    .flip-card {
-      perspective: 1100px;
-      height: 245px;
-      cursor: pointer;
-    }
-
-    .flip-inner {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-      transform-style: preserve-3d;
-    }
-
-    .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
-
-    .flip-front, .flip-back {
-      position: absolute;
-      inset: 0;
-      backface-visibility: hidden;
-      border-radius: 22px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .flip-front {
-      background: linear-gradient(145deg, rgba(64, 16, 86, 0.85), rgba(20, 8, 36, 0.92));
-      border: 1.5px solid rgba(255, 215, 0, 0.4);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
-    }
-
-    .flip-front span { font-size: 2.6rem; margin-bottom: 10px; }
-    .flip-front h3 { color: var(--gold); font-size: 1.15rem; margin-bottom: 6px; }
-    .flip-front small { color: var(--cyan); font-size: 0.82rem; letter-spacing: 1.5px; font-weight: 600; }
-
-    .flip-back {
-      background: linear-gradient(145deg, #4b0c46, #1a092e);
-      transform: rotateY(180deg);
-      border: 1.5px solid var(--pink);
-      box-shadow: 0 0 30px rgba(255, 30, 142, 0.4);
-    }
-
-    .flip-back p { font-size: 0.96rem; line-height: 1.65; color: #fff; }
-
-    /* PLAYBOY STATS */
-    .stats-box {
-      background: var(--glass);
-      backdrop-filter: blur(14px);
-      border: 1.5px solid rgba(255, 215, 0, 0.38);
-      border-radius: 24px;
-      padding: 28px;
-      max-width: 760px;
-      margin: 0 auto;
-      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.55);
-    }
-
-    .stat-row { margin-bottom: 18px; }
-    .stat-row:last-child { margin-bottom: 0; }
-    .stat-label { display: flex; justify-content: space-between; font-size: 0.95rem; margin-bottom: 7px; color: #ffea85; font-weight: 600; }
-    .stat-bar { height: 12px; background: rgba(255, 255, 255, 0.1); border-radius: 12px; overflow: hidden; }
-    .stat-fill {
-      height: 100%;
-      border-radius: 12px;
-      background: linear-gradient(90deg, var(--pink), var(--gold), var(--cyan));
-      box-shadow: 0 0 16px rgba(255, 30, 142, 0.7);
-    }
-
-    /* NEON PHOTO GALLERY */
-    .gallery-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-
-    .photo-card {
-      width: calc(33.33% - 14px);
-      min-width: 245px;
-      background: var(--glass);
-      border: 1.5px solid rgba(255, 215, 0, 0.4);
-      border-radius: 20px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
-    }
-
-    .photo-card:hover {
-      transform: translateY(-8px) scale(1.03);
-      border-color: var(--pink);
-      box-shadow: 0 18px 40px rgba(255, 30, 142, 0.45);
-    }
-
-    .photo-card img {
-      width: 100%;
-      height: 270px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .photo-caption {
-      padding: 13px;
-      text-align: center;
-      font-size: 0.92rem;
-      color: var(--gold);
-      font-weight: 600;
-    }
-
-    /* LIGHTBOX */
-    #lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(8, 3, 15, 0.94);
-      backdrop-filter: blur(8px);
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      z-index: 2000;
-      padding: 20px;
-    }
-
-    #lightbox.open { display: flex; }
-
-    #lightbox img {
-      max-width: 88vw;
-      max-height: 70vh;
-      border-radius: 14px;
-      border: 2px solid var(--gold);
-      box-shadow: 0 0 35px rgba(255, 215, 0, 0.4);
-      transition: transform 0.3s ease;
-    }
-
-    .lb-controls { margin-top: 20px; display: flex; gap: 14px; }
-    .lb-btn {
-      background: rgba(255, 255, 255, 0.12);
-      color: #fff;
-      border: 1px solid var(--gold);
-      padding: 10px 20px;
-      border-radius: 30px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-
-    /* GRAND FINALE WITH ANIMATED 16 CAKE */
-    .finale {
-      text-align: center;
-      margin-top: 65px;
-      padding: 45px 22px;
-      background: linear-gradient(145deg, rgba(72, 14, 92, 0.72), rgba(24, 8, 42, 0.88));
-      border-radius: 28px;
-      border: 1.5px solid rgba(255, 215, 0, 0.5);
-      box-shadow: 0 0 45px rgba(255, 30, 142, 0.28);
-      backdrop-filter: blur(12px);
-    }
-
-    .finale-cake-wrap {
-      position: relative;
-      width: 220px;
-      height: 195px;
-      margin: 18px auto 26px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-end;
-      cursor: pointer;
-    }
-
-    .finale-16 {
-      font-family: 'Cinzel', serif;
-      font-size: 4.2rem;
-      font-weight: 900;
-      line-height: 1;
-      margin-bottom: -6px;
-      z-index: 3;
-      background: linear-gradient(45deg, var(--gold), #fff, var(--pink), var(--cyan));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 18px rgba(255, 215, 0, 0.9));
-      animation: pulse16 1.6s ease-in-out infinite;
-    }
-
-    @keyframes pulse16 {
-      0%, 100% { transform: scale(1) translateY(0); filter: drop-shadow(0 0 16px rgba(255, 215, 0, 0.85)); }
-      50% { transform: scale(1.14) translateY(-6px); filter: drop-shadow(0 0 30px rgba(255, 30, 142, 0.95)); }
-    }
-
-    .finale-cake-top {
-      width: 135px;
-      height: 46px;
-      background: linear-gradient(180deg, #ff3e9d 0%, #ff3e9d 35%, #fff0d4 35%, #4a2015 45%, #2e120a 100%);
-      border-top: 3px solid var(--gold);
-      border-radius: 14px 14px 4px 4px;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
-      z-index: 2;
-    }
-
-    .finale-cake-base {
-      width: 195px;
-      height: 62px;
-      background: linear-gradient(180deg, #ff66b2 0%, #ff66b2 28%, #ffd700 28%, #ffd700 35%, #5c2818 35%, #30120a 100%);
-      border-radius: 14px 14px 10px 10px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
-      z-index: 1;
-    }
-
-    .finale-plate {
-      width: 230px;
-      height: 14px;
-      background: linear-gradient(90deg, #8c6b15, var(--gold), #fff3a1, var(--gold), #8c6b15);
-      border-radius: 50%;
-      margin-top: -4px;
-      box-shadow: 0 4px 20px rgba(255, 215, 0, 0.55);
-    }
   </style>
 </head>
 <body>
 
-  <div class="bg-glow"></div>
-  <div id="ambient-layer"></div>
-  <canvas id="fx-canvas"></canvas>
-
-  <!-- BACKGROUND AUDIO (VOCAROO - NO BUTTON, AUTO PLAYS ON TAP) -->
-  <audio id="bg-music" loop preload="auto">
-    <source src="https://media1.vocaroo.com/mp3/1hrCyUYVTmne" type="audio/mpeg">
+  <!-- Optional Birthday Song / Voice Note (Apna Vocaroo link yahan daal sakte ho) -->
+  <audio id="voiceAudio" preload="auto">
+    <source src="https://media.vocaroo.com/mp3/191Ks3w7lh2Q" type="audio/mpeg">
   </audio>
 
-  <!-- INTRO SCREEN: 15 TO 16 CAKE CUTTING -->
-  <div id="intro-screen">
-    <div class="intro-badge">👑 VIP 16TH BIRTHDAY EDITION 👑</div>
-    <div class="intro-title">Kanha Diwedi — Level 16 Loading...</div>
+  <canvas id="confetti-canvas"></canvas>
 
-    <div class="cake-stage">
-      <div id="num-15" class="age-number">15</div>
-      <div id="num-16" class="age-number">16</div>
-      <div id="knife" class="knife">🔪</div>
-      <div id="cake-body" class="cake-body">
-        <div class="cake-half cake-left"></div>
-        <div class="cake-half cake-right"></div>
+  <!-- SCENE 1: INTRO GIFT -->
+  <section id="scene-intro" class="scene active">
+    <div class="sub-kicker">Someone made this, just for you</div>
+    <div class="gift-wrap" onclick="openGift()">
+      <div class="gift-emoji">🎁</div>
+      <div class="script-title">For you, Shreya Bahan</div>
+      <div class="tap-hint">(Tap the gift to open ✨)</div>
+    </div>
+  </section>
+
+  <!-- SCENE 2: BLOSSOM TREE -->
+  <section id="scene-tree" class="scene">
+    <div class="tree-header">
+      <small>made for you, by hand</small>
+      <h1>Happy Birthday, Shreya! 🎂</h1>
+      <p>Har saal aapki smile aur bhi pyaari hoti jaaye. Aap jaisi bahan milna sach mein sabse bada gift hai! 💖</p>
+    </div>
+
+    <canvas id="tree-canvas" width="380" height="320"></canvas>
+
+    <button class="primary-btn" onclick="goToScene('scene-door')">Open Your Birthday Museum →</button>
+  </section>
+
+  <!-- SCENE 3: MUSEUM DOOR -->
+  <section id="scene-door" class="scene">
+    <div class="museum-kicker">I built you a Birthday Museum ✨</div>
+    <div class="museum-sub">Four little rooms. Made just for Shreya Bahan.</div>
+
+    <div class="door-frame" id="doorFrame" onclick="enterMuseum()">
+      <div class="door-inside-text">
+        <span>Welcome,</span>
+        <span>Shreya 🎂</span>
       </div>
-      <div class="cake-plate"></div>
+      <div class="door-leaf">
+        <div class="door-plaque">The Museum of<br>Shreya Bahan</div>
+        <div class="door-knob"></div>
+      </div>
     </div>
 
-    <button id="cut-btn" class="btn-gold" onclick="sliceCake()">🎂 Slice 15 & Unlock 16</button>
-  </div>
+    <div class="tap-hint" style="color:#e7c27d; margin-top:20px;">Tap the door to step inside 🚪✨</div>
+  </section>
 
-  <!-- MAIN WEBSITE (SECOND PAGE) -->
-  <div class="container">
-    <section class="hero">
-      <div class="vip-pill">🔥 CERTIFIED PLAYBOY • SWEET 16 🔥</div>
-      <h1>Happy 16th Birthday<br>Kanha Diwedi</h1>
-      <p>15 ko karke bye-bye, ab shuru ho gaya hai 16 ka naya swag! Style wahi, attitude royal, aur charm aisa ki sab dekhte reh jayein.</p>
-    </section>
+  <!-- SCENE 4: FOUR INTERACTIVE ROOMS -->
+  <section id="scene-rooms" class="scene">
+    <div class="room-wrapper">
 
-    <!-- 3D TILT BIRTHDAY CARD -->
-    <div class="tilt-card" id="tilt-card">
-      <h2>👑 The Playboy Manifesto</h2>
-      <p>
-        Happy 16th Birthday, Kanha! Ab tu officially Sweet 16 club mein aa gaya hai—aur sach bolun toh tere jaise charming aur bindass Playboy ke liye yeh saal sabse zyada dhamakedar hone wala hai.
-        Teri smile, tera style aur har mehfil ki jaan banne ka andaaz bilkul alag hai. Aise hi bindass reh, dil jeet-ta reh, aur har din ko full party bana de!
-      </p>
-    </div>
+      <!-- ROOM 1: SCRATCH CARD -->
+      <div id="room-0" class="room active">
+        <div class="room-tag">Room 1 — The Gallery</div>
+        <h2>A Special <span>Memory</span></h2>
+        <p class="room-desc">Apni ungli se golden card ko scratch karo ✨</p>
 
-    <!-- PLAYBOY LETTERS -->
-    <h2 class="section-title">💌 Playboy Letters (Tap to Flip)</h2>
-    <div class="letters-grid">
-      <div class="flip-card" onclick="flipCard(this)">
-        <div class="flip-inner">
-          <div class="flip-front">
-            <span>😎</span>
-            <h3>Letter #1: The Charm</h3>
-            <small>TAP TO OPEN</small>
+        <div class="scratch-box">
+          <img id="scratchImg" class="scratch-photo" alt="Birthday Memory">
+          <canvas id="scratch-canvas" width="260" height="280"></canvas>
+        </div>
+
+        <button class="ghost-btn" onclick="clearScratch()">Reveal Full Card ✨</button>
+        <button class="primary-btn" onclick="showRoom(1)">Keep Looking →</button>
+      </div>
+
+      <!-- ROOM 2: TILE PUZZLE -->
+      <div id="room-1" class="room">
+        <div class="room-tag">Room 2 — The Puzzle</div>
+        <h2>This photo fell <span>apart</span></h2>
+        <p class="room-desc">Kisi bhi 2 tiles par tap karke unhe swap karo aur photo jodo 🧩</p>
+
+        <div class="puzzle-grid" id="puzzleGrid"></div>
+        <div class="puzzle-status" id="puzzleStatus">Tap two tiles to swap them!</div>
+
+        <button class="ghost-btn" onclick="solvePuzzleNow()">Auto-Solve ✨</button>
+        <button class="primary-btn" onclick="showRoom(2)">Next Room →</button>
+      </div>
+
+      <!-- ROOM 3: SEALED LETTER + VOICE NOTE -->
+      <div id="room-2" class="room">
+        <div class="room-tag">Room 3 — The Reading Room</div>
+        <h2>A letter, sealed <span>just for you</span></h2>
+        <p class="room-desc" id="envHint">Wax seal par tap karke letter kholo 💌</p>
+
+        <div class="envelope-box" id="envelopeBox" onclick="openLetter()">
+          <div class="wax-seal">❤️</div>
+        </div>
+
+        <div class="letter-paper" id="letterPaper">
+          <p><strong>Dear Shreya Bahan, 🎂</strong></p>
+          <p>Aaj aapka special din hai, aur main bas itna kehna chahta hoon ki aap meri life ki sabse best bahan ho. Chahe jitni bhi masti ya nok-jhok ho, aapka saath hamesha sabse khaas hota hai.</p>
+          <p>Bhagwan kare aapki har khwahish poori ho, aap hamesha hasti-muskurati raho, aur zindagi mein bohot aage badho. Happy Birthday once again! ✨💖</p>
+          <div class="letter-sign">— Aapka Bhai (Abhi) ❤️</div>
+
+          <div class="voice-player">
+            <button class="play-circle" id="voiceBtn" onclick="toggleVoice()">▶</button>
+            <div class="voice-meta">
+              <strong>Birthday Special Song 🎶</strong>
+              <span id="voiceStatus">Tap to play</span>
+            </div>
           </div>
-          <div class="flip-back">
-            <p>"15 tak sirf trailer tha bhai, 16 mein poori picture baaki hai! Teri entry hote hi vibe badal jaati hai—asli Playboy energy yahi hoti hai."</p>
-          </div>
+        </div>
+
+        <button class="primary-btn" onclick="showRoom(3)">One Last Room →</button>
+      </div>
+
+      <!-- ROOM 4: PROMISES CHECKLIST -->
+      <div id="room-3" class="room">
+        <div class="room-tag">Room 4 — Forever</div>
+        <h2>Tick the ones you'll <span>hold me to</span></h2>
+        <p class="room-desc">Bhai-Bahan ke pakke birthday promises 🤝</p>
+
+        <div class="promise-card">
+          <label class="promise-row"><input type="checkbox" checked> Hamesha aapke saath khada rahunga, chahe koi bhi situation ho.</label>
+          <label class="promise-row"><input type="checkbox" checked> Har birthday par aapse party zaroor lunga (aur gift bhi dunga! 😅).</label>
+          <label class="promise-row"><input type="checkbox"> Aapko tang karna kabhi band nahi karunga ✨</label>
+          <label class="promise-row"><input type="checkbox"> Jab bhi aapko kisi ki zaroorat ho, ek call par haazir rahunga. 💖</label>
+        </div>
+
+        <button class="primary-btn" onclick="sealPromises()">Seal These Promises 💌</button>
+
+        <div id="final-wish">
+          <h3>Happy Birthday Shreya Bahan! 🎉🎂</h3>
+          <p style="font-size:0.84rem; color:#5c3a42; margin-top:6px;">Hamesha khush raho, chamakti raho! ✨🌹</p>
         </div>
       </div>
 
-      <div class="flip-card" onclick="flipCard(this)">
-        <div class="flip-inner">
-          <div class="flip-front">
-            <span>🔥</span>
-            <h3>Letter #2: Heartbreaker</h3>
-            <small>TAP TO OPEN</small>
-          </div>
-          <div class="flip-back">
-            <p>"Look killer, baatein smooth, aur attitude ekdum royal. Sweet 16 mein thoda sambhal ke rehna, warna har taraf sirf tera hi naam chalega!"</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="flip-card" onclick="flipCard(this)">
-        <div class="flip-inner">
-          <div class="flip-front">
-            <span>🥂</span>
-            <h3>Letter #3: Brother's Wish</h3>
-            <small>TAP TO OPEN</small>
-          </div>
-          <div class="flip-back">
-            <p>"Hamesha aise hi khush reh, bindass jee aur apni har wish poori kar. Happy 16th Birthday Kanha—party toh abhi shuru hui hai!"</p>
-          </div>
-        </div>
+      <!-- PAGINATION DOTS -->
+      <div class="dots" id="roomDots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
       </div>
     </div>
-
-    <!-- PLAYBOY STATS -->
-    <h2 class="section-title">📊 Kanha's Level 16 Stats</h2>
-    <div class="stats-box">
-      <div class="stat-row">
-        <div class="stat-label"><span>Playboy Charm</span><span>100%</span></div>
-        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-label"><span>Swag & Attitude</span><span>99%</span></div>
-        <div class="stat-bar"><div class="stat-fill" style="width: 99%;"></div></div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-label"><span>Party Vibe</span><span>100%</span></div>
-        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-label"><span>Sweet 16 Hype</span><span>MAXED OUT 🔥</span></div>
-        <div class="stat-bar"><div class="stat-fill" style="width: 100%;"></div></div>
-      </div>
-    </div>
-
-    <!-- PHOTO GALLERY (5 IMGBB PHOTOS) -->
-    <h2 class="section-title">📸 Playboy Gallery</h2>
-    <div class="gallery-grid">
-      <div class="photo-card" onclick="openLightbox(this.querySelector('img').src)">
-        <img src="https://i.ibb.co/GQzSxYcD/IMG-20261207-WA0011.jpg" alt="Kanha 1">
-        <div class="photo-caption">Royal Vibes Only 👑</div>
-      </div>
-      <div class="photo-card" onclick="openLightbox(this.querySelector('img').src)">
-        <img src="https://i.ibb.co/KpGxhGvy/IMG-20261207-WA0009.jpg" alt="Kanha 2">
-        <div class="photo-caption">Classic Playboy Look 😎</div>
-      </div>
-      <div class="photo-card" onclick="openLightbox(this.querySelector('img').src)">
-        <img src="https://i.ibb.co/KxJ54sjh/IMG-20261207-WA0010.jpg" alt="Kanha 3">
-        <div class="photo-caption">Unmatched Swag 🔥</div>
-      </div>
-      <div class="photo-card" onclick="openLightbox(this.querySelector('img').src)">
-        <img src="https://i.ibb.co/0pL8xKhN/IMG-20261207-WA0006.jpg" alt="Kanha 4">
-        <div class="photo-caption">Star of the Show ⭐</div>
-      </div>
-      <div class="photo-card" onclick="openLightbox(this.querySelector('img').src)">
-        <img src="https://i.ibb.co/fGddtGSF/IMG-20261207-WA0007.jpg" alt="Kanha 5">
-        <div class="photo-caption">Level 16 Unlocked 🎉</div>
-      </div>
-    </div>
-
-    <!-- GRAND FINALE WITH ANIMATED 16 CAKE -->
-    <div class="finale">
-      <h2 style="font-family:'Cinzel',serif; color:var(--gold); margin-bottom:8px;">🎉 Happy 16th Birthday Kanha! 🎉</h2>
-      <p style="color:#f0e6ff; margin-bottom:10px;">Cake par ya button par tap karo aur Level 16 ka dhamaka dekho!</p>
-
-      <div class="finale-cake-wrap" onclick="celebrateFinale()" title="Tap to Celebrate!">
-        <div class="finale-16">16</div>
-        <div class="finale-cake-top"></div>
-        <div class="finale-cake-base"></div>
-        <div class="finale-plate"></div>
-      </div>
-
-      <button class="btn-gold" onclick="celebrateFinale()">✨ Celebrate Level 16 ✨</button>
-    </div>
-  </div>
-
-  <!-- LIGHTBOX WITH ROTATE 90° -->
-  <div id="lightbox">
-    <img id="lb-img" src="" alt="Preview">
-    <div class="lb-controls">
-      <button class="lb-btn" onclick="rotateImg()">🔄 Rotate 90°</button>
-      <button class="lb-btn" onclick="closeLightbox()">✖ Close</button>
-    </div>
-  </div>
+  </section>
 
   <script>
-    const audio = document.getElementById('bg-music');
-    let musicStarted = false;
+    /* ============================================================
+       CUSTOMIZE PHOTO HERE:
+       Neeche apni ImgBB photo ka link paste kar sakte ho!
+       Abhi ke liye ek pyara default Birthday Card SVG laga hai.
+       ============================================================ */
+    const DEFAULT_CARD_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffd6e0"/>
+            <stop offset="100%" stop-color="#ff8fa3"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="400" fill="url(#bg)"/>
+        <circle cx="200" cy="175" r="95" fill="rgba(255,255,255,0.35)"/>
+        <text x="200" y="195" font-size="90" text-anchor="middle">🎂</text>
+        <text x="200" y="295" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#7a1631" text-anchor="middle">Happy Birthday</text>
+        <text x="200" y="335" font-family="Georgia, serif" font-size="26" fill="#9e2a47" text-anchor="middle">Shreya Bahan ✨</text>
+      </svg>
+    `);
 
-    function startMusic() {
-      if (!musicStarted) {
-        audio.play().then(() => {
-          musicStarted = true;
-        }).catch(() => {});
+    const PHOTO_URL = DEFAULT_CARD_SVG; // <-- Yahan "https://i.ibb.co/..." laga sakte ho
+
+    document.getElementById('scratchImg').src = PHOTO_URL;
+
+    /* ================= SCENE NAVIGATION ================= */
+    function goToScene(id) {
+      document.querySelectorAll('.scene').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      if (id === 'scene-tree') startTreeAnimation();
+    }
+
+    function openGift() {
+      launchConfetti(55, ['🌹', '🌸', '✨', '💖', '🎂']);
+      setTimeout(() => goToScene('scene-tree'), 500);
+    }
+
+    function enterMuseum() {
+      const frame = document.getElementById('doorFrame');
+      frame.classList.add('open');
+      setTimeout(() => {
+        goToScene('scene-rooms');
+        initScratchCard();
+        initPuzzle();
+      }, 950);
+    }
+
+    function showRoom(idx) {
+      document.querySelectorAll('.room').forEach((r, i) => r.classList.toggle('active', i === idx));
+      document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+      document.getElementById('scene-rooms').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ================= SCENE 2: BLOSSOM TREE CANVAS ================= */
+    let treeStarted = false;
+    function startTreeAnimation() {
+      if (treeStarted) return;
+      treeStarted = true;
+      const c = document.getElementById('tree-canvas');
+      const ctx = c.getContext('2d');
+      ctx.clearRect(0, 0, c.width, c.height);
+
+      function drawBranch(x, y, len, angle, width, depth) {
+        const x2 = x + Math.cos(angle) * len;
+        const y2 = y + Math.sin(angle) * len;
+
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo(x2, y2);
+        ctx.strokeStyle = '#5c3329';
+        ctx.lineWidth = width;
+        ctx.lineCap = 'round';
+        ctx.stroke();
+
+        if (depth <= 0) {
+          const colors = ['#ff4d6d', '#ff758f', '#ffb3c1', '#e63956'];
+          for (let i = 0; i < 4; i++) {
+            ctx.fillStyle = colors[Math.floor(Math.random() * colors.length)];
+            ctx.beginPath();
+            ctx.arc(x2 + (Math.random() - 0.5) * 20, y2 + (Math.random() - 0.5) * 20, Math.random() * 5 + 3, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          return;
+        }
+
+        setTimeout(() => {
+          drawBranch(x2, y2, len * 0.74, angle - 0.42, width * 0.7, depth - 1);
+          drawBranch(x2, y2, len * 0.74, angle + 0.42, width * 0.7, depth - 1);
+        }, 160);
       }
+
+      drawBranch(190, 310, 68, -Math.PI / 2, 10, 5);
     }
 
-    // Fallback: agar intro ke baad bhi browser ne roka ho, toh kisi bhi touch par gaana chal jaye
-    document.addEventListener('click', startMusic, { once: true });
+    /* ================= ROOM 1: SCRATCH CARD ================= */
+    let scratchReady = false;
+    function initScratchCard() {
+      if (scratchReady) return;
+      scratchReady = true;
+      const canvas = document.getElementById('scratch-canvas');
+      const ctx = canvas.getContext('2d');
 
-    // AMBIENT BACKGROUND: FALLING SPARKLES + FLOATING BALLOONS
-    const ambientLayer = document.getElementById('ambient-layer');
-    const fallSymbols = ['✨', '⭐', '🎊', '✦', '💛', '💖'];
-    const balloonSymbols = ['🎈', '🎈', '🎉', '🎈'];
+      const grad = ctx.createLinearGradient(0, 0, 260, 280);
+      grad.addColorStop(0, '#e7c27d');
+      grad.addColorStop(0.5, '#f6dfa4');
+      grad.addColorStop(1, '#cfa156');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 260, 280);
 
-    for (let i = 0; i < 24; i++) {
-      const el = document.createElement('div');
-      el.className = 'fall-item';
-      el.innerText = fallSymbols[Math.floor(Math.random() * fallSymbols.length)];
-      el.style.left = Math.random() * 100 + 'vw';
-      el.style.fontSize = (Math.random() * 14 + 10) + 'px';
-      el.style.animationDuration = (Math.random() * 6 + 6) + 's';
-      el.style.animationDelay = (Math.random() * 8) + 's';
-      ambientLayer.appendChild(el);
+      ctx.fillStyle = '#6e4a18';
+      ctx.font = '600 16px Poppins, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('✨ Scratch Here ✨', 130, 145);
+
+      let scratching = false;
+      function scratch(e) {
+        if (!scratching) return;
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        const x = (clientX - rect.left) * (canvas.width / rect.width);
+        const y = (clientY - rect.top) * (canvas.height / rect.height);
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        ctx.arc(x, y, 22, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      canvas.addEventListener('mousedown', () => scratching = true);
+      window.addEventListener('mouseup', () => scratching = false);
+      canvas.addEventListener('mousemove', scratch);
+
+      canvas.addEventListener('touchstart', e => { scratching = true; scratch(e); }, { passive: true });
+      canvas.addEventListener('touchend', () => scratching = false);
+      canvas.addEventListener('touchmove', scratch, { passive: true });
     }
 
-    for (let i = 0; i < 12; i++) {
-      const b = document.createElement('div');
-      b.className = 'balloon';
-      b.innerText = balloonSymbols[Math.floor(Math.random() * balloonSymbols.length)];
-      b.style.left = Math.random() * 95 + 'vw';
-      b.style.fontSize = (Math.random() * 1.2 + 1.6) + 'rem';
-      b.style.animationDuration = (Math.random() * 7 + 9) + 's';
-      b.style.animationDelay = (Math.random() * 10) + 's';
-      ambientLayer.appendChild(b);
+    function clearScratch() {
+      const canvas = document.getElementById('scratch-canvas');
+      canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
     }
 
-    // SUBTLE CLICK SOUND EFFECT
-    function playClick(freq = 540) {
-      try {
-        const ctx = new (window.AudioContext || window.webkitAudioContext)();
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, ctx.currentTime);
-        gain.gain.setValueAtTime(0.08, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.12);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-        osc.stop(ctx.currentTime + 0.12);
-      } catch (e) {}
+    /* ================= ROOM 2: 3x3 TILE PUZZLE ================= */
+    let order = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+    let selectedTile = null;
+    let puzzleInit = false;
+
+    function initPuzzle() {
+      if (puzzleInit) return;
+      puzzleInit = true;
+      order = [2, 0, 1, 5, 4, 3, 6, 8, 7];
+      renderPuzzle();
     }
 
-    function flipCard(el) {
-      playClick(680);
-      el.classList.toggle('flipped');
+    function renderPuzzle() {
+      const grid = document.getElementById('puzzleGrid');
+      grid.innerHTML = '';
+      order.forEach((pieceIdx, pos) => {
+        const tile = document.createElement('div');
+        tile.className = 'p-tile' + (selectedTile === pos ? ' selected' : '');
+        const row = Math.floor(pieceIdx / 3);
+        const col = pieceIdx % 3;
+        tile.style.backgroundImage = `url("${PHOTO_URL}")`;
+        tile.style.backgroundPosition = `${-col * 86}px ${-row * 86}px`;
+        tile.onclick = () => tapTile(pos);
+        grid.appendChild(tile);
+      });
     }
 
-    // 15 TO 16 CAKE CUTTING ANIMATION
-    function sliceCake() {
-      playClick(740);
-      startMusic();
-
-      const btn = document.getElementById('cut-btn');
-      btn.disabled = true;
-      btn.innerText = "✨ Unlocking Sweet 16...";
-
-      document.getElementById('knife').classList.add('slash');
-
-      setTimeout(() => {
-        document.getElementById('cake-body').classList.add('cut');
-        document.getElementById('num-15').classList.add('sliced');
-        document.getElementById('num-16').classList.add('revealed');
-        launchConfetti(160);
-      }, 450);
-
-      setTimeout(() => {
-        document.getElementById('intro-screen').classList.add('hidden');
-      }, 2200);
+    function tapTile(pos) {
+      if (selectedTile === null) {
+        selectedTile = pos;
+      } else {
+        [order[selectedTile], order[pos]] = [order[pos], order[selectedTile]];
+        selectedTile = null;
+        if (order.every((v, i) => v === i)) {
+          document.getElementById('puzzleStatus').textContent = 'Yay! Puzzle Solved! 🎉💖';
+          launchConfetti(40, ['✨', '💖', '🎉']);
+        }
+      }
+      renderPuzzle();
     }
 
-    function celebrateFinale() {
-      playClick(820);
-      startMusic();
-      launchConfetti(200);
+    function solvePuzzleNow() {
+      order = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+      selectedTile = null;
+      renderPuzzle();
+      document.getElementById('puzzleStatus').textContent = 'Perfect! ✨💖';
     }
 
-    // 3D TILT EFFECT
-    const tiltCard = document.getElementById('tilt-card');
-    tiltCard.addEventListener('mousemove', (e) => {
-      const rect = tiltCard.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      tiltCard.style.transform = `perspective(900px) rotateY(${x * 16}deg) rotateX(${-y * 16}deg)`;
-    });
-    tiltCard.addEventListener('mouseleave', () => {
-      tiltCard.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg)';
-    });
-
-    // LIGHTBOX + ROTATE 90°
-    let currentRot = 0;
-    function openLightbox(src) {
-      playClick(620);
-      currentRot = 0;
-      const img = document.getElementById('lb-img');
-      img.src = src;
-      img.style.transform = 'rotate(0deg)';
-      document.getElementById('lightbox').classList.add('open');
-    }
-    function rotateImg() {
-      playClick(540);
-      currentRot = (currentRot + 90) % 360;
-      document.getElementById('lb-img').style.transform = `rotate(${currentRot}deg)`;
-    }
-    function closeLightbox() {
-      playClick(420);
-      document.getElementById('lightbox').classList.remove('open');
+    /* ================= ROOM 3: ENVELOPE & VOICE NOTE ================= */
+    function openLetter() {
+      document.getElementById('envelopeBox').style.display = 'none';
+      document.getElementById('envHint').style.display = 'none';
+      document.getElementById('letterPaper').classList.add('open');
     }
 
-    // CONFETTI & SPARKS ENGINE
-    const canvas = document.getElementById('fx-canvas');
-    const ctx = canvas.getContext('2d');
-    let particles = [];
-
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    function launchConfetti(count = 130) {
-      const colors = ['#ffd700', '#ff1e8e', '#00f0ff', '#ffffff', '#ff9e00'];
-      for (let i = 0; i < count; i++) {
-        particles.push({
-          x: window.innerWidth / 2 + (Math.random() - 0.5) * 280,
-          y: window.innerHeight / 2,
-          vx: (Math.random() - 0.5) * 16,
-          vy: (Math.random() - 0.85) * 16,
-          size: Math.random() * 7 + 4,
-          color: colors[Math.floor(Math.random() * colors.length)],
-          life: 1
+    const voiceAudio = document.getElementById('voiceAudio');
+    let voicePlaying = false;
+    function toggleVoice() {
+      const btn = document.getElementById('voiceBtn');
+      const status = document.getElementById('voiceStatus');
+      if (voicePlaying) {
+        voiceAudio.pause();
+        voicePlaying = false;
+        btn.textContent = '▶';
+        status.textContent = 'Paused';
+      } else {
+        voiceAudio.play().then(() => {
+          voicePlaying = true;
+          btn.textContent = '⏸';
+          status.textContent = 'Playing... 🎶';
+        }).catch(() => {
+          status.textContent = 'Tap again to play';
         });
       }
     }
 
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      particles.forEach((p, idx) => {
+    /* ================= ROOM 4: PROMISES & CONFETTI ================= */
+    function sealPromises() {
+      document.getElementById('final-wish').style.display = 'block';
+      launchConfetti(75, ['🎂', '🎉', '✨', '💖', '🌹']);
+    }
+
+    const cCanvas = document.getElementById('confetti-canvas');
+    const cCtx = cCanvas.getContext('2d');
+    let pieces = [];
+
+    function resizeC() {
+      cCanvas.width = window.innerWidth;
+      cCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeC);
+    resizeC();
+
+    function launchConfetti(count, emojis) {
+      for (let i = 0; i < count; i++) {
+        pieces.push({
+          x: Math.random() * cCanvas.width,
+          y: -20 - Math.random() * 120,
+          vy: Math.random() * 3.5 + 2,
+          vx: (Math.random() - 0.5) * 3,
+          size: Math.random() * 14 + 14,
+          emoji: emojis[Math.floor(Math.random() * emojis.length)],
+          alpha: 1
+        });
+      }
+    }
+
+    function animateConfetti() {
+      cCtx.clearRect(0, 0, cCanvas.width, cCanvas.height);
+      pieces = pieces.filter(p => p.y < cCanvas.height + 40 && p.alpha > 0);
+      pieces.forEach(p => {
         p.x += p.vx;
         p.y += p.vy;
-        p.vy += 0.24;
-        p.life -= 0.012;
-        ctx.globalAlpha = Math.max(p.life, 0);
-        ctx.fillStyle = p.color;
-        ctx.fillRect(p.x, p.y, p.size, p.size * 0.6);
-        if (p.life <= 0) particles.splice(idx, 1);
+        if (p.y > cCanvas.height * 0.75) p.alpha -= 0.02;
+        cCtx.globalAlpha = Math.max(p.alpha, 0);
+        cCtx.font = `${p.size}px serif`;
+        cCtx.fillText(p.emoji, p.x, p.y);
       });
-      requestAnimationFrame(animate);
+      requestAnimationFrame(animateConfetti);
     }
-    animate();
+    animateConfetti();
   </script>
 </body>
 </html>
